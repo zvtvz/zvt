@@ -206,7 +206,7 @@ def get_top_ten_free_holder_stats(code):
                 if holder["HOLD_RATIO_CHANGE"]:
                     change = holder["HOLD_RATIO_CHANGE"] / 100
             except Exception as e:
-                logger.warning(f"Wrong holder {holder}", e)
+                logger.warning("Wrong holder %s: %s", holder, e)
 
             return {
                 "code": code,
@@ -613,7 +613,7 @@ def get_future_list():
                     assert False
                 entity["code"] = entity["code"].upper()
             except Exception as e:
-                logger.error(f"wrong item: {item}", e)
+                logger.error("wrong item: %s: %s", item, e)
                 continue
 
         entity["entity_type"] = "future"

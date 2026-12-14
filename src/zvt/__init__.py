@@ -181,7 +181,7 @@ def init_plugins():
             try:
                 _plugins[name] = importlib.import_module(name)
             except Exception as e:
-                logger.warning(f"failed to load plugin {name}", e)
+                logger.warning("failed to load plugin %s: %s", name, e)
     logger.info(f"loaded plugins:{_plugins}")
 
 
@@ -241,7 +241,7 @@ if platform.system() == "Windows":
     try:
         import zvt.recorders.qmt as qmt_recorder
     except Exception as e:
-        logger.error("QMT not work", e)
+        logger.error("QMT not work: %s", e)
 else:
     logger.warning("QMT need run in Windows!")
 
