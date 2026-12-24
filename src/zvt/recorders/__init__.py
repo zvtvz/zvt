@@ -106,6 +106,12 @@ from .wb import __all__ as _wb_all
 
 __all__ += _wb_all
 
+# import all from submodule assetfeed
+from .assetfeed import *
+from .assetfeed import __all__ as _assetfeed_all
+
+__all__ += _assetfeed_all
+
 # import all from submodule joinquant
 from .joinquant import *
 from .joinquant import __all__ as _joinquant_all
