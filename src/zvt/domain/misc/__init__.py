@@ -31,3 +31,9 @@ from .stock_news import *
 from .stock_news import __all__ as _stock_news_all
 
 __all__ += _stock_news_all
+
+# import all from submodule crowd_attention
+from .crowd_attention import *
+from .crowd_attention import __all__ as _crowd_attention_all
+
+__all__ += _crowd_attention_all
