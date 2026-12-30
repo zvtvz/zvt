@@ -655,7 +655,7 @@ the data could be updated from different provider, this make the system stable.
 git clone https://github.com/zvtvz/zvt.git
 ```
 
-set up virtual env(python>=3.8),install requirements
+Create a virtual environment with Python 3.9 or later (below 4.0) and install the dependencies:
 ```
 pip3 install -r requirements.txt
 pip3 install pytest
