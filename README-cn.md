@@ -673,7 +673,7 @@ ZVT支持数据增量更新，用户之间可以共享历史数据，这样可�
 git clone https://github.com/zvtvz/zvt.git
 ```
 
-设置项目的virtual env(python>=3.6),安装依赖
+使用 Python 3.9 或更高版本（低于 4.0）创建虚拟环境，并安装依赖：
 ```
 pip3 install -r requirements.txt
 pip3 install pytest
